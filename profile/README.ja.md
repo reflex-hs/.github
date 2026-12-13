@@ -27,6 +27,10 @@
 
 Google · Meta · OpenAI · LINE · Supabase · Dokploy · Dokku · Lemmy · Homarr · Komodo
 
+## 🗺️ 製品
+
+**[Reflex Atlas](https://reflex-hs.jp/atlas/)** — 脆弱性診断・ハードウェア診断のチームのための、案件と所見の管理ツール。案件・対象機器・所見・作業をつなげて管理し、深刻度・CVSS・CWE・再現手順を残せます。MCP で手元の AI ともつながります。先行利用の受け付け中（無料）。
+
 ## 🔧 道具
 
 | リポジトリ | できること |
