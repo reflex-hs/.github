@@ -27,6 +27,10 @@ One of the tools we use in that work is open source here.
 
 Google · Meta · OpenAI · LINE · Supabase · Dokploy · Dokku · Lemmy · Homarr · Komodo
 
+## 🗺️ Product
+
+**[Reflex Atlas](https://reflex-hs.jp/en/atlas/)** — engagement and findings management for pentest and hardware security teams. Link engagements, devices, findings and tasks; track severity, CVSS, CWE and reproduction steps; connect your AI over MCP. Early access is open and free.
+
 ## 🔧 Tool
 
 | Repository | What it does |
